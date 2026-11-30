@@ -3,7 +3,8 @@
 ** Business Analytics & Operations Management student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-<img width="200" height="200" alt="011JD17Nov23" src="https://github.com/user-attachments/assets/3bbd74b5-97c6-43f9-b3a1-16a860a1a652" />
+<img width="200" alt="Screenshot 2026-11-30 at 2 09 04 pm" src="https://github.com/user-attachments/assets/783d2ef7-6887-4eee-81bb-8eef78fdeb02" />
+
 
 
 ## About me
