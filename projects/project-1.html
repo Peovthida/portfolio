@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predicting Which Customers Will Leave | Portfolio</title>
+
+    <style>
+        :root {
+            --primary: #243e50;
+            --accent: #52796f;
+            --background: #f5f7f9;
+            --surface: #ffffff;
+            --text: #334155;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Navigation */
+
+        nav {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-content {
+            display: flex;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .back-link {
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Header */
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 85px 0;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        h1 {
+            font-size: clamp(36px, 5vw, 56px);
+            line-height: 1.2;
+            letter-spacing: -1.5px;
+            max-width: 850px;
+        }
+
+        /* Main content and cards */
+
+        main {
+            padding: 50px 0;
+        }
+
+        section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 34px;
+            margin-bottom: 24px;
+            box-shadow: 0 3px 12px rgba(36, 62, 80, 0.03);
+        }
+
+        h2 {
+            font-size: 24px;
+            color: var(--primary);
+            line-height: 1.4;
+            margin-bottom: 22px;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 38px;
+            height: 3px;
+            background: var(--accent);
+            border-radius: 2px;
+            margin-top: 10px;
+        }
+
+        /* Tools */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            list-style: none;
+        }
+
+        .skill-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 9px 16px;
+            background: #edf4f1;
+            border: 1px solid #dce9e3;
+            color: #36594f;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 5px;
+        }
+
+        /* Mobile responsiveness */
+
+        @media (max-width: 700px) {
+            .nav-content {
+                padding: 16px 0;
+            }
+
+            header {
+                padding: 50px 0;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 28px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            main {
+                padding: 25px 0;
+            }
+
+            section {
+                padding: 24px;
+                margin-bottom: 18px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            .skills {
+                gap: 8px;
+            }
+
+            .skill-tag {
+                font-size: 13px;
+                padding: 8px 12px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Back to portfolio -->
+
+    <nav aria-label="Portfolio navigation">
+        <div class="container nav-content">
+            <a class="back-link" href="../index.html">
+                &larr; Back to my portfolio
+            </a>
+        </div>
+    </nav>
+
+    <!-- Project header -->
+
+    <header>
+        <div class="container hero">
+            <div class="hero-text">
+                <h1>Predicting Which Customers Will Leave</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Business question -->
+
+        <section>
+            <h2>The business question</h2>
+
+            <p>
+                Which SignalBay Wireless customers are likely to cancel?
+            </p>
+        </section>
+
+        <!-- Data -->
+
+        <section>
+            <h2>The data</h2>
+
+            <p>
+                2,400 practice customers with their contract,
+                monthly charge and support calls.
+            </p>
+        </section>
+
+        <!-- Method -->
+
+        <section>
+            <h2>What I did</h2>
+
+            <p>
+                I trained a decision tree in Python to sort
+                customers into "stay" and "leave".
+            </p>
+        </section>
+
+        <!-- Findings -->
+
+        <section>
+            <h2>What I found</h2>
+
+            <p>
+                Customers on month-to-month contracts who call
+                support often are the most likely to leave.
+            </p>
+        </section>
+
+        <!-- Business implications -->
+
+        <section>
+            <h2>Why it matters</h2>
+
+            <p>
+                The company can call these customers first and
+                fix their problems before they cancel.
+            </p>
+        </section>
+
+        <!-- Tools -->
+
+        <section>
+            <h2>Tools</h2>
+
+            <ul class="skills">
+                <li class="skill-tag">Python</li>
+                <li class="skill-tag">pandas</li>
+                <li class="skill-tag">scikit-learn</li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
